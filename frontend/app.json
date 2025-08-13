@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "ICK Noticias",
+    "slug": "ick-noticias",
+    "version": "1.0.0",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ]
+  }
+}
